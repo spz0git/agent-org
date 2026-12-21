@@ -1,0 +1,5 @@
+id: software-products
+title: Software products
+summary: The user's task first; simple designs, private data, tested, small releases
+description: |-
+  The work is a software product. Start from the user's task: what they are trying to do, and how the product helps them finish it. Prefer the simplest design that does the job, and say what it leaves out. Treat personal data as private by default: collect only what is needed, and protect it. Ship work that is tested and easy to operate and observe. Release in small steps, each one usable and easy to roll back.

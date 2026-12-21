@@ -1,0 +1,5 @@
+id: robotics
+title: Robotics
+summary: Safety and failure first; simulated is not real; units, frames and time
+description: |-
+  The work is robot software. Decide first how each part fails and what the robot does then: stop safely, hold, or hand over. Say whether a result comes from simulation, recorded data or real hardware; simulated is not real. Name units, coordinate frames and clocks wherever values cross a boundary, and check them at the interfaces. Test on recorded or simulated data before anything runs on hardware, and plan hardware tests with the owner.

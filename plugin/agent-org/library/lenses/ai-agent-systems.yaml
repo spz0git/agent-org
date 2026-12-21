@@ -1,0 +1,5 @@
+id: ai-agent-systems
+title: AI and agent systems
+summary: Evaluation and baselines first; cost per task; reproducible runs, never one run
+description: |-
+  The work is AI and agent systems. Decide how a change will be evaluated before building it: the tasks, the metric and the baseline it must beat. Measure cost per turn and per task alongside quality. Make every run reproducible: record the model, the prompt, the settings and the data. Model output varies from run to run, so never conclude from one run: repeat it and report the spread.

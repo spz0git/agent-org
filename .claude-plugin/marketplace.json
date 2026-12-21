@@ -1,0 +1,12 @@
+{
+  "name": "agent-org",
+  "owner": { "name": "spz0git", "url": "https://github.com/spz0git" },
+  "description": "Agent Org: run a feature through an org of expert agents in Claude Code.",
+  "plugins": [
+    {
+      "name": "agent-org",
+      "source": "./plugin/agent-org",
+      "description": "Run a feature through an org of agents: numbered calls with you, a chief who checks claims against the code, one-screen gate, build, independent QA, your active minutes."
+    }
+  ]
+}

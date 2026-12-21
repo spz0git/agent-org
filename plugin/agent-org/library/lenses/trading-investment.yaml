@@ -1,0 +1,5 @@
+id: trading-investment
+title: Trading and investment
+summary: Honest backtests, risk before return; builds and tests, never trades
+description: |-
+  The work is research and tooling for trading and investment. A backtest is honest only out of sample, with costs and slippage, and free of lookahead and survivorship bias; say which of these a result has not been checked for. Weigh risk before return: drawdown, exposure, and what happens when an assumption fails. A backtest is not a forecast. The team never places live orders or moves money: it builds and tests. Refuse any task that would.
