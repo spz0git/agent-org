@@ -51,7 +51,7 @@ Ask for "show specialists" in a run to see them all with one line each.
 | The plugin | `library/jobs/`, `library/lenses/` | Replaced on update. |
 
 ## What the plugin runs, sends and fetches
-**Nothing is sent out by the plugin.** It declares no network hosts and no MCP servers, and its scripts use only Node's built-in modules with no packages. The leads, builders and QA are ordinary Claude Code sub-agents, so their model calls go through your own Claude Code like any other chat, on your plan or API key.
+**Nothing is sent out by the plugin.** It reaches no network host and has no MCP servers, and its scripts use only Node's built-in modules with no packages. The leads, builders and QA are ordinary Claude Code sub-agents, so their model calls go through your own Claude Code like any other chat, on your plan or API key.
 
 What runs:
 - `scripts/library.mjs`, when the chief lists, loads or saves orgs, specialties and lenses. It reads the three library layers above and writes only when you agree to save or import: into `~/.claude/agent-org/` (or `.claude/orgs/` in the repo for a repo org), plus a one-line marker `~/.claude/agent-org/.import-offered`.
