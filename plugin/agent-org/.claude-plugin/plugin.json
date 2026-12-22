@@ -1,7 +1,7 @@
 {
   "name": "agent-org",
   "displayName": "Agent Org",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run a feature through an org of agents: leads as lenses settle the \"what\" with you in numbered calls, a chief checks their claims against the code, one-screen gate, build, independent QA, and your active minutes.",
   "author": { "name": "spz0git", "url": "https://github.com/spz0git" },
   "homepage": "https://spyroszaf.com/journal/agent-org",

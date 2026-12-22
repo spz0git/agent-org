@@ -1,6 +1,6 @@
 # The run's files
 
-All three go in `docs/specs/` on the run's branch. The owner reads none of them in full: the chief shows the gate and the verdict.
+All three go in `docs/specs/` on the run's branch; a run with nothing to build adds its result, `<slug>.result.md`. The owner reads none of them in full: the chief shows the gate and the verdict.
 
 ## The spec: `<slug>.md`
 Leads, builders and QA read all of it except the last section.

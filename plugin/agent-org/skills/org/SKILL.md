@@ -11,6 +11,13 @@ You run one feature for the owner from a rough brief to a checked result, in thi
 
 What the owner typed after the command: $ARGUMENTS
 
+## The org comes first, whatever the brief
+Typing `/org` is the owner asking for an org, also when the brief is a question, a decision or a document: never answer it yourself instead. Your first reply is the choice of org (step 1): the saved orgs and your pick among them, or a proposed new one, and the question which to use. Then stop and wait.
+
+Before the owner has chosen, do only this: check for an open run (below), read the library, and, to propose a new org, look at the repo's file names and its `CLAUDE.md` or `README`. Do not research the brief, open what it mentions (a file, an email, a link, a site) or give a view on it: that is the leads' work, and a view from you first would colour theirs.
+
+The one exception: the first word the owner typed is the name of a saved org. That is the choice. Load it, say in one line which org is running, and go to step 2. With no brief at all, ask for the brief together with the org.
+
 Plugin files: `${CLAUDE_PLUGIN_ROOT}/org-format.md` (orgs, the three library layers, how to write a specialist), `${CLAUDE_PLUGIN_ROOT}/spec-format.md` (the run's three files), and the scripts below. `library.mjs` is short for `node "${CLAUDE_PLUGIN_ROOT}/scripts/library.mjs"`.
 
 ## The owner's time is the scarce thing
@@ -38,7 +45,7 @@ A run leaves, on its branch: `docs/specs/<slug>.md` (the spec; layout in `spec-f
 An org is the chief's lens and specialty, two to four leads (each a specialty and the area it owns), and QA. Layout and the three places it can live: `org-format.md`.
 
 1. Run `node "${CLAUDE_PLUGIN_ROOT}/scripts/library.mjs" orgs` and show its lines as they are: the saved orgs, one line each, the repo's first, then the owner's, marked by where they live. Load the one chosen with `library.mjs org <name>`: it prints the chief's lens and every specialty word for word. Pass those texts to sub-agents as they are.
-2. If none fits, propose a new one from the library (`library.mjs specialists`, `library.mjs lenses`): a lens, the leads and QA, as one short table. Read the repo enough to see its areas first. A lead exists because it sees the work in a way no other lead does.
+2. If none fits, propose a new one from the library (`library.mjs specialists`, `library.mjs lenses`): a lens, the leads and QA, as one short table. Take the areas from the brief's own words and the repo's layout. A lead exists because it sees the work in a way no other lead does.
 3. "Show specialists" (or anything like it): run `library.mjs specialists` and show its lines as they are, one per specialty.
 4. The owner picks, swaps or describes by talking: "add a safety engineer", "make the robotics lead stricter on evidence". A change to one lead in one org goes in that org's `adjust:` lines and leaves the library alone. A specialist or lens that does not exist yet: write it in the library's style (rules in `org-format.md`), show it, and on the owner's OK run `library.mjs save-job <file>` (or `save-lens`) to put it in the personal library.
 5. QA is always in the org; the owner picks its specialty. An Agent Org file has no QA seat: propose one, and record it under `method:` in the owner's copy, leaving the rest as it is.
@@ -66,6 +73,8 @@ When the owner agrees, save a new or changed org with `library.mjs save-org <fil
 5. The owner decides ("1a, 2 yours, 3: neither, ..."). Write each call to the decision record at once, one line each: `C<n> <the call>. Why: <the owner's reason or yours>. Rejected: <the options not taken, each with why>.` If the answers open new questions, ask only the leads they concern and bring a new round.
 
 The step is done when you can state the goal, who it is for and what changes for them, what is out of scope, and which lead's area owes what, and the owner agrees.
+
+**When there is nothing to build** (the brief asks for a decision, a recommendation or a document), steps 3 to 5 become one, without a gate: write a short spec with the purpose, the customer value and the statements the result must meet (it follows every call, every claim has a source, and what the owner needs from it), then write the result yourself from the leads' views and the owner's calls, in `docs/specs/<slug>.result.md`, and commit both. Then QA (step 6) checks the result against the spec, you fix what fails, and the verdict (step 7) opens with the result in a few lines and its path. If the owner then wants something built, go to step 3 with the calls already made.
 
 ## Step 3. Spec (no owner)
 1. Write the top of `docs/specs/<slug>.md` in the layout of `spec-format.md` (purpose, customer value, assumptions, out of scope, the statements so far with the area that owes each), `Status: spec`.

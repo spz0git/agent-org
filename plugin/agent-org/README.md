@@ -19,7 +19,7 @@ Open Claude Code in the git repo you want to work on, on a clean branch, and typ
 ```
 /agent-org:org add a dark mode toggle to the settings page
 ```
-Plugin commands always carry the plugin's name, so the command is `/agent-org:org`. With no saved org, the chief reads the repo and proposes one from the library (a lens, the leads and QA) as a short table; say "go", or change it by talking ("add a security engineer", "drop the designer"). From there:
+Plugin commands always carry the plugin's name, so the command is `/agent-org:org`. The first thing you see is always the choice of org, before any work on the brief. With no saved org that fits, the chief proposes one from the library (a lens, the leads and QA) as a short table; say "go", or change it by talking ("add a security engineer", "drop the designer"). From there:
 
 1. **The "what"**: you answer the numbered calls ("1a, 2 yours, 3: neither, keep it local"). Repeat until the goal, the value and the scope are clear.
 2. **Spec**: the leads write it to `docs/specs/<slug>.md`, without you.
@@ -28,7 +28,9 @@ Plugin commands always carry the plugin's name, so the command is `/agent-org:or
 5. **QA**: a fresh agent writes its own scenarios from the spec, on `qa/<slug>`, and reports pass, fail or could not check per statement.
 6. **Verdict**: how many statements pass, open calls, branches, your active minutes, and one question: did it deliver the value?
 
-Review and merge are yours. Save an org you like ("save this org") and name it next time: `/agent-org:org web-app add CSV export`.
+Review and merge are yours. Save an org you like ("save this org") and name it first next time to skip the choice: `/agent-org:org web-app add CSV export`.
+
+The brief can also be a question, a decision or a document (`/agent-org:org should we move to usage-based pricing?`). You pick the org and make the calls in the same way; with nothing to build, the run skips the gate and the build and ends with a written result that QA has checked.
 
 ## The library: specialties and lenses
 A **specialty** says what an expert knows (what it owns, answers for, refuses to ship, and what done means); the plugin's agents add the role (lead, builder, QA). A **lens** is a domain's first concerns, held by the chief. The plugin ships 21 specialties and 5 lenses:
