@@ -6,7 +6,7 @@
     {
       "name": "agent-org",
       "source": "./plugin/agent-org",
-      "description": "Run a feature through an org of agents: numbered calls with you, a chief who checks claims against the code, one-screen gate, build, independent QA, your active minutes."
+      "description": "Run a feature through an org of agents: numbered calls with you, a chief who checks claims against the code, one-screen gate, build, independent QA, your active minutes. Or a document: a spec, requirements or a UI review, checked against its sources."
     }
   ]
 }
