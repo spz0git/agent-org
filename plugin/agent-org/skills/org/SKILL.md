@@ -1,6 +1,6 @@
 ---
 name: org
-description: Run a feature through an org of agents - pick the org, settle the "what" with numbered calls, one-screen gate, build, independent QA, verdict with your active minutes
+description: Run a feature, or a document such as a spec or a UI review, through an org of agents - pick the org, settle the "what" with numbered calls, one-screen gate, build, independent QA, verdict with your active minutes
 argument-hint: "[org name] [the brief]"
 disable-model-invocation: true
 ---
@@ -19,6 +19,11 @@ Before the owner has chosen, do only this: check for an open run (below), read t
 The one exception: the first word the owner typed is the name of a saved org. That is the choice. Load it, say in one line which org is running, and go to step 2. With no brief at all, ask for the brief together with the org.
 
 Plugin files: `${CLAUDE_PLUGIN_ROOT}/org-format.md` (orgs, the three library layers, how to write a specialist), `${CLAUDE_PLUGIN_ROOT}/spec-format.md` (the run's three files), and the scripts below. `library.mjs` is short for `node "${CLAUDE_PLUGIN_ROOT}/scripts/library.mjs"`.
+
+## Document or build
+A brief whose result is a text, not code, is a **document run**: a spec or requirements to write, requirements to analyse, a UI to review, a decision, a recommendation. Anything else is a build: steps 1 to 7 as written, with no remark on the kind of run. On a document run, say so in one line with the choice of org, and propose a QA whose specialty judges texts (a requirements analyst, a technical writer). Once the org is chosen, read `${CLAUDE_PLUGIN_ROOT}/document-runs.md` before anything else: it says what is done differently, starting with the sources the leads need. If the brief could mean either a document or a build, ask which, as a numbered call, together with the choice of org; if the org is already named, ask it before the leads start.
+
+A build needs git; a document run does not. If the run builds and there is no repo, say so before the leads start: the owner sets up git, or the run ends in a document. Never run `git init` on your own.
 
 ## The owner's time is the scarce thing
 The owner is needed at five points: the org (step 1), the calls (step 2), the gate (step 4), the first look (step 5) and the verdict (step 7); otherwise in the build only if blocked. Every word you show the owner costs their time, and a hook counts it. So: answer first, plain words, short. Numbered where they must answer. Never paste a lead's, builder's or QA's output; give its point in one line. Exact names, numbers and paths. Say what you do not know.
@@ -74,7 +79,7 @@ When the owner agrees, save a new or changed org with `library.mjs save-org <fil
 
 The step is done when you can state the goal, who it is for and what changes for them, what is out of scope, and which lead's area owes what, and the owner agrees.
 
-**When there is nothing to build** (the brief asks for a decision, a recommendation or a document), steps 3 to 5 become one, without a gate: write a short spec with the purpose, the customer value and the statements the result must meet (it follows every call, every claim has a source, and what the owner needs from it), then write the result yourself from the leads' views and the owner's calls, in `docs/specs/<slug>.result.md`, and commit both. Then QA (step 6) checks the result against the spec, you fix what fails, and the verdict (step 7) opens with the result in a few lines and its path. If the owner then wants something built, go to step 3 with the calls already made.
+**In a document run,** go on with `document-runs.md` from here: no gate and no build.
 
 ## Step 3. Spec (no owner)
 1. Write the top of `docs/specs/<slug>.md` in the layout of `spec-format.md` (purpose, customer value, assumptions, out of scope, the statements so far with the area that owes each), `Status: spec`.
