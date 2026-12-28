@@ -46,9 +46,10 @@ or `/agent-org:org review the UI of our sign-up screens`, or `/agent-org:org sho
 All of it is in `docs/specs/`: `<slug>.md` (the spec), `.decisions.md`, `.sources/`, `.result.md` and `.check.md`. In a git repo the run commits them on `org/<slug>`; without one it only writes the files, and never runs `git init`. A run that builds code still needs git.
 
 ## The library: specialties and lenses
-A **specialty** says what an expert knows (what it owns, answers for, refuses to ship, and what done means); the plugin's agents add the role (lead, builder, QA). A **lens** is a domain's first concerns, held by the chief. The plugin ships 21 specialties and 5 lenses:
+A **specialty** says what an expert knows (what it owns, answers for, refuses to ship, and what done means); the plugin's agents add the role (lead, builder, QA). A **lens** is a domain's first concerns, held by the chief. The plugin ships 24 specialties and 5 lenses:
 
 - Software: full-stack engineer, mobile engineer, UI/UX designer, software QA engineer, end-to-end quality engineer, security and privacy engineer, real-time engineer.
+- Product and research: product manager, requirements analyst, user researcher.
 - Data and AI: data engineer, data scientist, ML/AI engineer, agent systems engineer.
 - Robotics: systems, autonomy, simulation, full-stack and validation engineers.
 - Trading: quantitative researcher, trading systems engineer.
