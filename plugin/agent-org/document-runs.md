@@ -26,7 +26,7 @@ All in `docs/specs/`, in the repo or, without one, in the current folder:
 
 ## A UI or UX review
 Work from the real screens, never from the code or a description alone.
-1. If the chat has a browser tool, take the screenshots yourself: each screen in the brief, in each state you can reach (empty, loading, error, long text, many items, no permission) and at phone and desktop widths. Save each as a file, one source per screenshot, with its address, state and width in the index. Do not sign in, submit, buy or delete anything without the owner's OK.
+1. If the chat has a browser tool, take the screenshots yourself: each screen in the brief, in each state you can reach (empty, loading, error, long text, many items, no permission) and at phone and desktop widths, plus any other device the brief or the sources mention. Save each as a file, one source per screenshot, with its address, state and width in the index. Do not sign in, submit, buy or delete anything without the owner's OK.
 2. Otherwise, or if the tool cannot save a file, ask the owner for the screenshots before the leads start: list the screens and states you need in one short post.
 3. Each finding has a stable id (`F1`...), and names: the screen and state with its source id, the problem, who it affects, its severity and a proposed fix. Severity: **blocker** (a user cannot finish the task, or loses data or money), **major** (many are slowed, misled or shut out), **minor** (the rest). Order by severity.
 4. Every screen or state nobody saw goes under `## Not reviewed`, by name.
