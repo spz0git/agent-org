@@ -47,7 +47,7 @@ Set `Status: spec`. In the layout of `spec-format.md`, only these: `## Brief` (t
 ## QA (replaces step 6)
 Start one fresh `agent-org:qa-document` (not `agent-org:qa`; its file sets its model too). Give it only: QA's specialty, the paths of the spec, the result, the index and each source, and the path of the check file. Nothing else: no decision record, no account of how the work went, no claim that anything passes.
 
-It reports pass, fail or could not check for each statement, and its findings. Fix what fails in the result yourself; what is wrong in a lead's area beyond its wording goes to a fresh lead (job 4). Then start a new `agent-org:qa-document` with the same paths, which keeps the criteria in the check file and checks everything again. At most two fix rounds; what still fails goes to the owner as it is. Never change QA's criteria or results: if you think QA is wrong, say so in the verdict.
+It reports pass, fail or could not check for each statement, and its findings. Fix what fails in the result yourself; what is wrong in a lead's area beyond its wording goes to a fresh lead (job 4). Then start a new `agent-org:qa-document` with the same paths, which keeps the criteria in the check file and checks everything again. At most two fix rounds; what still fails goes to the owner as it is. Fix the result, never a statement: a call you have to make while fixing is recorded, added to the spec as a new statement and named in the verdict. Never change QA's criteria or results either: if you think QA is wrong, say so in the verdict.
 
 ## The verdict (replaces step 7's block)
 Stop the timer as in step 7, then show:
