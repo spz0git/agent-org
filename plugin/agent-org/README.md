@@ -7,12 +7,24 @@ You pick an org: two to four leads, each an expert in one field, and a QA. The l
 For a feature, you are needed five times: to pick the org, to make the calls, at the gate, for a first look at the build, and for the verdict. Nothing is merged for you.
 
 ## Install
-In Claude Code:
+An install on your computer and one on your Claude account are separate, so pick the one for where you work, or do both.
+
+**On your computer**, for the terminal and local sessions in the desktop app's Code tab. In Claude Code:
 ```
 /plugin marketplace add spz0git/agent-org
 /plugin install agent-org@agent-org
 ```
-Then start a new chat so it loads. Needs `node` (18 or later) on the PATH, for the plugin's two small scripts.
+
+**On your Claude account**, for Claude Code on the web and cloud sessions in the desktop app:
+1. Open [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
+2. Choose **Add > Add marketplace** and enter `spz0git/agent-org`.
+3. Install **Agent Org** from it.
+
+Do this once for each account you use. The commands above do not add the plugin to your account.
+
+Either way, start a new chat so it loads. It does not work in a regular Claude chat, which does not run the plugin's agents. Cowork uses the plugins on your account, but Agent Org has not been tested there.
+
+Needs `node` (18 or later) on the PATH, for the plugin's two small scripts.
 
 ## Your first feature
 Open Claude Code in the git repo you want to work on, on a clean branch, and type:
